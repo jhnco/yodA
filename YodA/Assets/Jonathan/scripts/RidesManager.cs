@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Xml.Linq;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class RidesManager : MonoBehaviour
@@ -9,6 +11,7 @@ public class RidesManager : MonoBehaviour
     PlayerMovement PlayerMovement;
     TreeCollManager TreeCollManager;
     TreeAnimations TreeAnimations;
+    ridesAnimationManager ridesAnimationManager;
     [SerializeField] TMP_Text pressESlide;
     [SerializeField] TMP_Text pressESwing;
     [SerializeField] TMP_Text pressECarousel;
@@ -26,6 +29,8 @@ public class RidesManager : MonoBehaviour
     bool rodeAllRidesMoreThanOnce = true;
     bool isDestroyed = false;
     [SerializeField] GameObject Parent;
+    [SerializeField] GameObject Player;
+    Color Scolor;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -43,6 +48,11 @@ public class RidesManager : MonoBehaviour
 
         RidesToText[name].text = "";
         DestRidesToText[name].text = "";
+
+
+        ridesAnimationManager = Parent.GetComponent<ridesAnimationManager>();
+
+        Scolor = Player.GetComponent<SpriteRenderer>().color;
     }
 
     // Update is called once per frame
@@ -57,13 +67,25 @@ public class RidesManager : MonoBehaviour
                     TreeCollManager.hasRiddenRide = true;
                 }
                 isRidingRide = true;
-                TreeAnimations.isHappy = true;
+                if(TreeCollManager.numDestroyed == 0 )
+                {
+                    TreeAnimations.isHappy = true;
+                }
                 PlayerMovement.SetCanMove(false);
                 TreeCollManager.RideAmount[name]++;
                 TreeCollManager.rideAmountSum++;
 
                 RidesToText[name].text = $"Riding {name}";
+                switch(name)
+                {
+                    case "Carousel":
+                        ridesAnimationManager.ChangeAnimationState("carousel with player");
+                        Scolor.a = 0;
+                        Player.GetComponent<SpriteRenderer>().color = Scolor;
+                        break;
 
+                }
+              
                 Invoke("StopRiding", 3f);
             }
 
@@ -118,6 +140,12 @@ public class RidesManager : MonoBehaviour
         PlayerMovement.SetCanMove(true);
         lastRideTime = Time.timeSinceLevelLoad;
         RidesToText[name].text = useText + " " + name;
+        if (name == "Carousel")
+        {
+            ridesAnimationManager.ChangeAnimationState("carousel idle");
+        }
+        Scolor.a = 1;
+        Player.GetComponent<SpriteRenderer>().color = Scolor;
         isRidingRide = false;
 
     }

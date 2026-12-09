@@ -2,25 +2,27 @@ using UnityEngine;
 
 public class TreeAnimations : MonoBehaviour
 {
-    
+    Animator anim;
+    string currentAnimation;
 
     public bool isHappy = false;
-    [SerializeField] Sprite sad;
-    [SerializeField] Sprite happy;
+    [SerializeField] string sad;
+    [SerializeField] string happy;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
-        
+        anim = GetComponent<Animator>();
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        if(isHappy & gameObject.GetComponent<SpriteRenderer>().sprite != happy)
+        if (isHappy)
         {
             makeHappy();
         }
-        else if(!isHappy & gameObject.GetComponent<SpriteRenderer>().sprite != sad)
+        else if(!isHappy)
         {
             makeSad();
         }
@@ -28,11 +30,18 @@ public class TreeAnimations : MonoBehaviour
 
     void makeHappy()
     {
-        gameObject.GetComponent<SpriteRenderer>().sprite = happy;
+        ChangeAnimationState(happy);
     }
 
     void makeSad()
     {
-        gameObject.GetComponent<SpriteRenderer>().sprite = sad;
+        ChangeAnimationState(sad);
+    }
+
+    public void ChangeAnimationState(string newAnimation)
+    {
+        if (currentAnimation == newAnimation) return;
+        anim.Play(newAnimation);
+        currentAnimation = newAnimation;
     }
 }

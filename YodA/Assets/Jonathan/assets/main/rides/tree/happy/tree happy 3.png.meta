@@ -1,0 +1,312 @@
+fileFormatVersion: 2
+guid: 8215131ab68ca744aa497de00321bce7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6556738651258218953
+    second: tree happy 3_0
+  - first:
+      213: -3179856936318336270
+    second: tree happy 3_1
+  - first:
+      213: 6403571599197258658
+    second: tree happy 3_2
+  - first:
+      213: -789028280690329321
+    second: tree happy 3_3
+  - first:
+      213: -5731501198184580200
+    second: tree happy 3_4
+  - first:
+      213: 7594253655284483214
+    second: tree happy 3_5
+  - first:
+      213: 5444050622975866446
+    second: tree happy 3_6
+  - first:
+      213: -5546956853158290841
+    second: tree happy 3_7
+  - first:
+      213: -278119467908931866
+    second: tree happy 3_8
+  - first:
+      213: -121378687834006917
+    second: tree happy 3_9
+  - first:
+      213: -7590843784028655785
+    second: tree happy 3_10
+  - first:
+      213: 7798926892002960836
+    second: tree happy 3_11
+  - first:
+      213: 2577313507039992843
+    second: tree happy 3_12
+  - first:
+      213: -7626896420825544564
+    second: tree happy 3_13
+  - first:
+      213: -162693407451452424
+    second: tree happy 3_14
+  - first:
+      213: 5271510037980205872
+    second: tree happy 3_15
+  - first:
+      213: 7344890642384642846
+    second: tree happy 3_16
+  - first:
+      213: -4318689275240388767
+    second: tree happy 3_17
+  - first:
+      213: -1799023696028291770
+    second: tree happy 3_18
+  - first:
+      213: 5171683329248899579
+    second: tree happy 3_19
+  - first:
+      213: 8459675835664468730
+    second: tree happy 3_20
+  - first:
+      213: -5765681192210132464
+    second: tree happy 3_21
+  - first:
+      213: 925967263198002648
+    second: tree happy 3_22
+  - first:
+      213: 4725766849250950713
+    second: tree happy 3_23
+  - first:
+      213: -344270816403744337
+    second: tree happy 3_24
+  - first:
+      213: -1331329981634441170
+    second: tree happy 3_25
+  - first:
+      213: -5259278053472411982
+    second: tree happy 3_26
+  - first:
+      213: -4126968646838209384
+    second: tree happy 3_27
+  - first:
+      213: -2675784886108064631
+    second: tree happy 3_28
+  - first:
+      213: 7921208113937087385
+    second: tree happy 3_29
+  - first:
+      213: 7259071721853939618
+    second: tree happy 3_30
+  - first:
+      213: -9017838856176886313
+    second: tree happy 3_31
+  - first:
+      213: 3093335549574085197
+    second: tree happy 3_32
+  - first:
+      213: -8647807892863513995
+    second: tree happy 3_33
+  - first:
+      213: 2822749366816604431
+    second: tree happy 3_34
+  - first:
+      213: -5706014940662145913
+    second: tree happy 3_35
+  - first:
+      213: 2324265893862945459
+    second: tree happy 3_36
+  - first:
+      213: -2118534443214043556
+    second: tree happy 3_37
+  - first:
+      213: 6569446340555688615
+    second: tree happy 3_38
+  - first:
+      213: -4843033508722102542
+    second: tree happy 3_39
+  - first:
+      213: -7829171073037442983
+    second: tree happy 3_40
+  - first:
+      213: 7223940476238785182
+    second: tree happy 3_41
+  - first:
+      213: -467296707744106113
+    second: tree happy 3_42
+  - first:
+      213: -2434439848218990230
+    second: tree happy 3_43
+  - first:
+      213: 5279700694620106040
+    second: tree happy 3_44
+  - first:
+      213: 7137578329505483897
+    second: tree happy 3_45
+  - first:
+      213: -8441398143352925966
+    second: tree happy 3_46
+  - first:
+      213: -51827475182862203
+    second: tree happy 3_47
+  - first:
+      213: -5817986644721215563
+    second: tree happy 3_48
+  - first:
+      213: -2458238014259059394
+    second: tree happy 3_49
+  - first:
+      213: -1201302297813672188
+    second: tree happy 3_50
+  - first:
+      213: -2275917790470472838
+    second: tree happy 3_51
+  - first:
+      213: 7021123408351710652
+    second: tree happy 3_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tree happy 3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1442
+        height: 2441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7361eae8fe8c105a0800000000000000
+      internalID: -6556738651258218953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ce15a421dd6832c44964620d6a2713fd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tree happy 3_0: -6556738651258218953
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -181,100 +181,95 @@ public class TreeCollManager : MonoBehaviour
         }
     }
 
-    IEnumerator FirstTalk()
+    // ---------------- Dialogue helpers ----------------
+
+    // Seconds after a line appears before a key press is accepted.
+    const float keyDelay = 0.5f;
+
+    // Ignores input for keyDelay seconds, then waits for a NEW key press.
+    // (Presses during the delay are ignored, which also stops the key that started the talk from counting.)
+    IEnumerator WaitForKey()
+    {
+        yield return new WaitForSeconds(keyDelay);
+        while (!Input.anyKeyDown)
+            yield return null;
+    }
+
+    void BeginTalk()
     {
         treeIsTalking = true;
-        TreeAnimations.isHappy = true;
         PlayerMovement.SetCanMove(false);
         CameraZoom.ZoomIn();
         InlargeTextSize();
-        speechText.text = "My goodness a person! No one has come here in ages!";
-        yield return new WaitForSeconds(4);
-        speechText.text = "Please, Go on a ride, I'll give you my most special leaf!";
-        yield return new WaitForSeconds(4);
-        speechText.text = "Im only happy when someone rides the rides...";
-        yield return new WaitForSeconds(3);
-        speechText.text = "";
-        TreeAnimations.isHappy = false;
+    }
+
+    // Zoom out, wait 0.2s, then clear the text and give control back.
+    IEnumerator EndTalk()
+    {
         ReduceTextSize();
-        PlayerMovement.SetCanMove(true);
         CameraZoom.ZoomOut();
+        yield return new WaitForSeconds(0.2f);
+        speechText.text = "";
+        PlayerMovement.SetCanMove(true);
         treeIsTalking = false;
+    }
+
+    // ---------------- Talks ----------------
+
+    IEnumerator FirstTalk()
+    {
+        BeginTalk();
+        TreeAnimations.isHappy = true;
+
+        speechText.text = "My goodness a person! No one has come here in ages!";
+        yield return WaitForKey();
+        speechText.text = "Please, Go on a ride, I'll give you my most special leaf!";
+        yield return WaitForKey();
+        speechText.text = "Im only happy when someone rides the rides...";
+        yield return WaitForKey();
+
+        TreeAnimations.isHappy = false;
+        yield return EndTalk();
     }
 
     IEnumerator OtherTalk()
     {
-        treeIsTalking = true;
-        PlayerMovement.SetCanMove(false);
-        CameraZoom.ZoomIn();
-        InlargeTextSize();
+        BeginTalk();
         speechText.text = $"{oneMoreRideStart[Random.Range(0, 4)]}{oneMoreRideEnd[Random.Range(0, 3)]}";
-        yield return new WaitForSeconds(4);
-        speechText.text = "";
-        ReduceTextSize();
-        PlayerMovement.SetCanMove(true);
-        CameraZoom.ZoomOut();
-        treeIsTalking = false;
+        yield return WaitForKey();
+        yield return EndTalk();
     }
 
     IEnumerator SpecificTalk(int ride)
     {
-        treeIsTalking = true;
-        PlayerMovement.SetCanMove(false);
-        CameraZoom.ZoomIn();
-        InlargeTextSize();
+        BeginTalk();
         speechText.text = $"{oneMoreRideStart[Random.Range(0, 4)]}{specificRideEnd[ride]}";
-        yield return new WaitForSeconds(4);
-        speechText.text = "";
-        ReduceTextSize();
-        PlayerMovement.SetCanMove(true);
-        CameraZoom.ZoomOut();
-        treeIsTalking = false;
+        yield return WaitForKey();
+        yield return EndTalk();
     }
 
     IEnumerator GiveLeaf()
     {
-        treeIsTalking = true;
-        PlayerMovement.SetCanMove(false);
-        CameraZoom.ZoomIn();
-        InlargeTextSize();
-        speechText.text = $"*Gives Leaf*";
-        yield return new WaitForSeconds(4);
-        speechText.text = "";
-        ReduceTextSize();
-        PlayerMovement.SetCanMove(true);
-        CameraZoom.ZoomOut();
-        treeIsTalking = false;
+        BeginTalk();
+        speechText.text = "*Gives Leaf*";
+        yield return WaitForKey();
+        yield return EndTalk();
     }
 
     IEnumerator FirstDestroyed()
     {
-        treeIsTalking = true;
-        PlayerMovement.SetCanMove(false);
-        CameraZoom.ZoomIn();
-        InlargeTextSize();
-        speechText.text = $"Nooo!! Why would you do that?!";
-        yield return new WaitForSeconds(4);
-        speechText.text = "";
-        ReduceTextSize();
-        PlayerMovement.SetCanMove(true);
-        CameraZoom.ZoomOut();
-        treeIsTalking = false;
+        BeginTalk();
+        speechText.text = "Nooo!! Why would you do that?!";
+        yield return WaitForKey();
+        yield return EndTalk();
     }
 
     IEnumerator SecondDestroyed()
     {
-        treeIsTalking = true;
-        PlayerMovement.SetCanMove(false);
-        CameraZoom.ZoomIn();
-        InlargeTextSize();
-        speechText.text = $"Stop it! I'll give you the leaf! Just leave... Please.";
-        yield return new WaitForSeconds(4);
-        speechText.text = "";
-        ReduceTextSize();
-        PlayerMovement.SetCanMove(true);
-        CameraZoom.ZoomOut();
-        treeIsTalking = false;
+        BeginTalk();
+        speechText.text = "Stop it! I'll give you the leaf! Just leave... Please.";
+        yield return WaitForKey();
+        yield return EndTalk();
     }
 
 
