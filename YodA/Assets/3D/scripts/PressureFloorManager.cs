@@ -61,7 +61,7 @@ public class PressureFloorManager : MonoBehaviour
     private List<FloorTile> allTiles = new List<FloorTile>(); // Every tile in the level
     private float elapsedTime;       // How long the player has survived
     private float nextRoundTimer;    // Countdown until the next tiles disappear
-    private bool levelEnded;         // True once the player has won or lost
+    public bool levelEnded;         // True once the player has won or lost
     private Rigidbody playerBody;    // The player's Rigidbody (kept awake so they can fall)
 
     private void Start()
