@@ -31,7 +31,7 @@ public class sceneTransition : MonoBehaviour
 
     private void Update()
     {
-        if (!PressureFloorManager.levelEnded || targetCamera == null || square == null) return;
+        if (!PressureFloorManager.beatenLevel || targetCamera == null || square == null) return;
 
         Transform camT = targetCamera.transform;
 

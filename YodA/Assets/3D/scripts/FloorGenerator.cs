@@ -11,7 +11,7 @@ public class FloorGenerator : MonoBehaviour
     public GameObject tilePrefab;
 
     [Tooltip("How many boxes in the row")]
-    public int tileCount = 12;
+    public int tileCount = 8;
 
     [Tooltip("Width of one box (match the prefab's X scale)")]
     public float tileWidth = 2f;

@@ -64,6 +64,8 @@ public class PressureFloorManager : MonoBehaviour
     private bool levelEnded;         // True once the player has won or lost
     private Rigidbody2D playerBody;  // The player's Rigidbody2D (kept awake so they can fall)
 
+    public bool beatenLevel = false;
+
     private void Start()
     {
         // Collect every FloorTile that is a child of tilesParent
@@ -192,6 +194,7 @@ public class PressureFloorManager : MonoBehaviour
     private void WinLevel()
     {
         levelEnded = true;
+        beatenLevel = true;
         if (timerText != null) timerText.text = "0:00";
         if (messageText != null) messageText.text = "VICTORY!\nYou survived!";
         Debug.Log("Player won!");
