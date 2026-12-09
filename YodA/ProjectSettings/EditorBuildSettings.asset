@@ -17,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/elaad/scenes/PixelArt Scene.unity
     guid: 613e9eb526db8f84cb0af40d1b5d26a5
+  - enabled: 1
+    path: Assets/3D/Scenes/3DScene.unity
+    guid: 7b6cadf5264c17c4c83cbffdc070da39
+  - enabled: 1
+    path: Assets/3D/Scenes/SmileyFlowerScene.unity
+    guid: 7387290ff9b7db948b6906e3910b0a58
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

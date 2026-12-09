@@ -1,0 +1,54 @@
+newmtl PinkLight
+Kd 0.933 0.122 0.502
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl PinkDark
+Kd 0.831 0.082 0.420
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl White
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl EyePeach
+Kd 0.965 0.725 0.545
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl Black
+Kd 0.067 0.067 0.067
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl Outline
+Kd 0.067 0.067 0.067
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl Brown
+Kd 0.545 0.369 0.235
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl GreenLight
+Kd 0.247 0.710 0.306
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
+newmtl GreenDark
+Kd 0.051 0.478 0.251
+Ka 0 0 0
+Ks 0 0 0
+d 1
+
