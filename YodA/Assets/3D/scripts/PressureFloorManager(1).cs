@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
+using TMPro;
 
 /// <summary>
 /// Manages the "Pressure Floor" survival level:
@@ -48,10 +48,10 @@ public class PressureFloorManager : MonoBehaviour
 
     [Header("UI")]
     [Tooltip("Text that shows the remaining time")]
-    public Text timerText;
+    public TMP_Text timerText;
 
     [Tooltip("Text that shows the victory / game over message")]
-    public Text messageText;
+    public TMP_Text messageText;
 
     [Header("After Game Over")]
     [Tooltip("Seconds before the level restarts after losing. Set to 0 to disable.")]
@@ -61,8 +61,8 @@ public class PressureFloorManager : MonoBehaviour
     private List<FloorTile> allTiles = new List<FloorTile>(); // Every tile in the level
     private float elapsedTime;       // How long the player has survived
     private float nextRoundTimer;    // Countdown until the next tiles disappear
-    public bool levelEnded;         // True once the player has won or lost
-    private Rigidbody playerBody;    // The player's Rigidbody (kept awake so they can fall)
+    private bool levelEnded;         // True once the player has won or lost
+    private Rigidbody2D playerBody;  // The player's Rigidbody2D (kept awake so they can fall)
 
     private void Start()
     {
@@ -70,9 +70,9 @@ public class PressureFloorManager : MonoBehaviour
         FloorTile[] found = tilesParent.GetComponentsInChildren<FloorTile>();
         allTiles.AddRange(found);
 
-        // Find the player's Rigidbody (if they have one)
-        playerBody = player.GetComponent<Rigidbody>();
-        if (playerBody == null) playerBody = player.GetComponentInParent<Rigidbody>();
+        // Find the player's Rigidbody2D (if they have one)
+        playerBody = player.GetComponent<Rigidbody2D>();
+        if (playerBody == null) playerBody = player.GetComponentInParent<Rigidbody2D>();
 
         // Hide the message at the start
         if (messageText != null) messageText.text = "";
