@@ -62,12 +62,17 @@ public class PressureFloorManager : MonoBehaviour
     private float elapsedTime;       // How long the player has survived
     private float nextRoundTimer;    // Countdown until the next tiles disappear
     private bool levelEnded;         // True once the player has won or lost
+    private Rigidbody playerBody;    // The player's Rigidbody (kept awake so they can fall)
 
     private void Start()
     {
         // Collect every FloorTile that is a child of tilesParent
         FloorTile[] found = tilesParent.GetComponentsInChildren<FloorTile>();
         allTiles.AddRange(found);
+
+        // Find the player's Rigidbody (if they have one)
+        playerBody = player.GetComponent<Rigidbody>();
+        if (playerBody == null) playerBody = player.GetComponentInParent<Rigidbody>();
 
         // Hide the message at the start
         if (messageText != null) messageText.text = "";
@@ -79,6 +84,10 @@ public class PressureFloorManager : MonoBehaviour
     private void Update()
     {
         if (levelEnded) return; // Do nothing once the level is over
+
+        // 0. Keep the player's physics awake. A sleeping Rigidbody does not
+        //    notice that the box under it disappeared, so it would float in the air.
+        if (playerBody != null) playerBody.WakeUp();
 
         // 1. Update the survival time
         elapsedTime += Time.deltaTime;

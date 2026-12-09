@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3137628188443964653}
   - component: {fileID: 1855995129811169972}
   - component: {fileID: 4757496712637960636}
-  - component: {fileID: 6846796525803161132}
+  - component: {fileID: 6806846178187107675}
   m_Layer: 6
   m_Name: FloorTile
   m_TagString: Floor
@@ -140,7 +140,7 @@ PolygonCollider2D:
       - {x: 0.49785733, y: -0.5064737}
       - {x: 0.50295204, y: 0.5011903}
   m_UseDelaunayMesh: 0
---- !u!114 &6846796525803161132
+--- !u!114 &6806846178187107675
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
