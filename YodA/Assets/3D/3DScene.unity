@@ -534,14 +534,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 1065418641}
   tilesParent: {fileID: 1383080436}
-  levelDuration: 120
+  levelDuration: 60
   fallHeight: -5
   startInterval: 4
-  endInterval: 1.2
-  startTilesPerRound: 1
-  endTilesPerRound: 4
-  warningTime: 1
-  respawnTime: 4
+  endInterval: 2.5
+  startTilesPerRound: 3
+  endTilesPerRound: 5
+  warningTime: 0.5
+  respawnTime: 2
   timerText: {fileID: 0}
   messageText: {fileID: 0}
   restartDelay: 3
