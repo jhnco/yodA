@@ -1,0 +1,267 @@
+fileFormatVersion: 2
+guid: 7ac4e197e0ad2ef47a0ac1ee42c68ee4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7081530423571680591
+    second: tree_sad_1_no_leaf_0
+  - first:
+      213: 5340187450835546556
+    second: tree_sad_1_no_leaf_1
+  - first:
+      213: 5842325611269881591
+    second: tree_sad_1_no_leaf_2
+  - first:
+      213: 270391303918723532
+    second: tree_sad_1_no_leaf_3
+  - first:
+      213: -2372013969296477186
+    second: tree_sad_1_no_leaf_4
+  - first:
+      213: -7664952384565081111
+    second: tree_sad_1_no_leaf_5
+  - first:
+      213: -3336545589318010526
+    second: tree_sad_1_no_leaf_6
+  - first:
+      213: -7916545616177176686
+    second: tree_sad_1_no_leaf_7
+  - first:
+      213: 3156008543800943176
+    second: tree_sad_1_no_leaf_8
+  - first:
+      213: -1545479758067974325
+    second: tree_sad_1_no_leaf_9
+  - first:
+      213: 6007148300008518821
+    second: tree_sad_1_no_leaf_10
+  - first:
+      213: -7384216016142392170
+    second: tree_sad_1_no_leaf_11
+  - first:
+      213: -967596018675273834
+    second: tree_sad_1_no_leaf_12
+  - first:
+      213: 1120420634747622144
+    second: tree_sad_1_no_leaf_13
+  - first:
+      213: -5236292587256731861
+    second: tree_sad_1_no_leaf_14
+  - first:
+      213: -1812077014493953526
+    second: tree_sad_1_no_leaf_15
+  - first:
+      213: 7015303495081813410
+    second: tree_sad_1_no_leaf_16
+  - first:
+      213: 3363154525911009976
+    second: tree_sad_1_no_leaf_17
+  - first:
+      213: 6650343474783104568
+    second: tree_sad_1_no_leaf_18
+  - first:
+      213: -7659701606824304953
+    second: tree_sad_1_no_leaf_19
+  - first:
+      213: -266074568287279330
+    second: tree_sad_1_no_leaf_20
+  - first:
+      213: 2038310365767256385
+    second: tree_sad_1_no_leaf_21
+  - first:
+      213: -4007573611771074149
+    second: tree_sad_1_no_leaf_22
+  - first:
+      213: 7837460481111166219
+    second: tree_sad_1_no_leaf_23
+  - first:
+      213: 5545312696679424476
+    second: tree_sad_1_no_leaf_24
+  - first:
+      213: 8171939648501740276
+    second: tree_sad_1_no_leaf_25
+  - first:
+      213: -83708382310185289
+    second: tree_sad_1_no_leaf_26
+  - first:
+      213: 8554048101218153632
+    second: tree_sad_1_no_leaf_27
+  - first:
+      213: 2304489901102722642
+    second: tree_sad_1_no_leaf_28
+  - first:
+      213: -18091634866548261
+    second: tree_sad_1_no_leaf_29
+  - first:
+      213: 281799632696076709
+    second: tree_sad_1_no_leaf_30
+  - first:
+      213: -7339321597215517441
+    second: tree_sad_1_no_leaf_31
+  - first:
+      213: 3742807295769529507
+    second: tree_sad_1_no_leaf_32
+  - first:
+      213: 1527400259012869357
+    second: tree_sad_1_no_leaf_33
+  - first:
+      213: -3169044817299694528
+    second: tree_sad_1_no_leaf_34
+  - first:
+      213: 3905147318900910434
+    second: tree_sad_1_no_leaf_35
+  - first:
+      213: 7777417609558233599
+    second: tree_sad_1_no_leaf_36
+  - first:
+      213: -2016645609089035743
+    second: tree_sad_1_no_leaf_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tree_sad_1_no_leaf_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1412
+        height: 2535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d8c139666a64260800000000000000
+      internalID: 7081530423571680591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c8c9ce2b1f30a30449c75d16a4627e5b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tree_sad_1_no_leaf_0: 7081530423571680591
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

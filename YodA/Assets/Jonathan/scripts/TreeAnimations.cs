@@ -6,8 +6,11 @@ public class TreeAnimations : MonoBehaviour
     string currentAnimation;
 
     public bool isHappy = false;
+    public bool bNoLeaf = false;
     [SerializeField] string sad;
     [SerializeField] string happy;
+    [SerializeField] string sNoLeaf;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -18,7 +21,11 @@ public class TreeAnimations : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (isHappy)
+        if(bNoLeaf)
+        {
+            noLeaf();
+        }
+        else if (isHappy)
         {
             makeHappy();
         }
@@ -36,6 +43,11 @@ public class TreeAnimations : MonoBehaviour
     void makeSad()
     {
         ChangeAnimationState(sad);
+    }
+
+    public void noLeaf()
+    {
+        ChangeAnimationState(sNoLeaf);
     }
 
     public void ChangeAnimationState(string newAnimation)

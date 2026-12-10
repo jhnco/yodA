@@ -41,7 +41,7 @@ public class TreeCollManager : MonoBehaviour
     public Dictionary<string, int> RideAmount = new Dictionary<string, int>();
     public int rideAmountSum = 0;
 
-    bool getLeaf = true;
+    public bool getLeaf = true;
     public int numDestroyed = 0;
     int destroyedTalkNum = 0;
 
@@ -51,6 +51,10 @@ public class TreeCollManager : MonoBehaviour
     // Maximum time each dialogue line stays visible.
     const float textDuration = 3f;
 
+    [SerializeField] GameObject leafSpawnPoint;
+    [SerializeField] GameObject leaf;
+
+    public bool gaveLeaf = false;
     void Start()
     {
         PlayerMovement = FindFirstObjectByType<PlayerMovement>();
@@ -265,9 +269,12 @@ public class TreeCollManager : MonoBehaviour
     IEnumerator GiveLeaf()
     {
         BeginTalk();
-        speechText.text = "*Gives Leaf*";
+        speechText.text = "Here, take it";
+        TreeAnimations.bNoLeaf = true;
+        Instantiate(leaf, leafSpawnPoint.transform);
         yield return WaitForKey();
         yield return EndTalk();
+        gaveLeaf = true;
     }
 
     IEnumerator FirstDestroyed()
@@ -282,8 +289,11 @@ public class TreeCollManager : MonoBehaviour
     {
         BeginTalk();
         speechText.text = "Stop it! I'll give you the leaf! Just leave... Please.";
+        TreeAnimations.bNoLeaf = true;
+        Instantiate(leaf, leafSpawnPoint.transform);
         yield return WaitForKey();
         yield return EndTalk();
+        gaveLeaf = true;
     }
 
 

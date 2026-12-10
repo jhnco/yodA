@@ -100,7 +100,19 @@ public class RidesManager : MonoBehaviour
 
             else if(Input.GetKeyDown(KeyCode.F) && !isDestroyed && rodeAllRidesMoreThanOnce && Time.timeSinceLevelLoad >= lastRideTime + delayBetweenRides)
             {
-                Parent.GetComponent<SpriteRenderer>().color = Color.black;
+                switch (name)
+                {
+                    case "Carousel":
+                        ridesAnimationManager.ChangeAnimationState("carousel destroyed");
+                        break;
+
+                    case "Swing":
+                        ridesAnimationManager.ChangeAnimationState("swing destroyed");
+                        break;
+                    case "Slide":
+                        ridesAnimationManager.ChangeAnimationState("slide destroyed");
+                        break;
+                }
                 TreeCollManager.numDestroyed++;
                 RidesToText[name].text = "";
                 DestRidesToText[name].text = "";

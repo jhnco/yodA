@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class LeafPickup : MonoBehaviour
@@ -14,7 +15,7 @@ public class LeafPickup : MonoBehaviour
 
     Vector3 startPos;
     Vector3 startScale;
-    bool collected;
+    public bool collected;
     float t;
     Transform target;
     Vector3 arcStart;
