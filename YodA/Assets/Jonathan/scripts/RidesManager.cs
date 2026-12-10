@@ -75,7 +75,6 @@ public class RidesManager : MonoBehaviour
                 TreeCollManager.RideAmount[name]++;
                 TreeCollManager.rideAmountSum++;
 
-                RidesToText[name].text = $"Riding {name}";
                 switch(name)
                 {
                     case "Carousel":
@@ -84,8 +83,18 @@ public class RidesManager : MonoBehaviour
                         Player.GetComponent<SpriteRenderer>().color = Scolor;
                         break;
 
+                    case "Swing":
+                        ridesAnimationManager.ChangeAnimationState("swing with player");
+                        Scolor.a = 0;
+                        Player.GetComponent<SpriteRenderer>().color = Scolor;
+                        break;
+                    case "Slide":
+                        ridesAnimationManager.ChangeAnimationState("slide with player");
+                        Scolor.a = 0;
+                        Player.GetComponent<SpriteRenderer>().color = Scolor;
+                        break;
                 }
-              
+
                 Invoke("StopRiding", 3f);
             }
 
@@ -106,7 +115,7 @@ public class RidesManager : MonoBehaviour
         {
             if(!isDestroyed)
             {
-                RidesToText[name].text = useText + " " + name;
+                RidesToText[name].text = useText;
                 inUsageRange = true;
                 rodeAllRidesMoreThanOnce = true;
                 foreach (var ride in TreeCollManager.RideAmount)
@@ -118,7 +127,7 @@ public class RidesManager : MonoBehaviour
                 }
                 if (rodeAllRidesMoreThanOnce)
                 {
-                    DestRidesToText[name].text = destroyText + " " + name;
+                    DestRidesToText[name].text = destroyText;
                 }
             }
         }
@@ -139,10 +148,22 @@ public class RidesManager : MonoBehaviour
         TreeAnimations.isHappy = false;
         PlayerMovement.SetCanMove(true);
         lastRideTime = Time.timeSinceLevelLoad;
-        RidesToText[name].text = useText + " " + name;
-        if (name == "Carousel")
+        RidesToText[name].text = useText;
+        if(rodeAllRidesMoreThanOnce)
         {
-            ridesAnimationManager.ChangeAnimationState("carousel idle");
+            DestRidesToText[name].text = destroyText;
+        }
+        switch (name)
+        {
+            case "Carousel":
+                ridesAnimationManager.ChangeAnimationState("carousel idle");
+                break;
+            case "Swing":
+                ridesAnimationManager.ChangeAnimationState("swing idle");
+                break;
+            case "Slide":
+                ridesAnimationManager.ChangeAnimationState("slide idle");
+                break;
         }
         Scolor.a = 1;
         Player.GetComponent<SpriteRenderer>().color = Scolor;

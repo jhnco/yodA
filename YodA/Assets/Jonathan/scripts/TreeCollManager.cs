@@ -45,6 +45,12 @@ public class TreeCollManager : MonoBehaviour
     public int numDestroyed = 0;
     int destroyedTalkNum = 0;
 
+    // Seconds before input is accepted.
+    const float keyDelay = 0.5f;
+
+    // Maximum time each dialogue line stays visible.
+    const float textDuration = 3f;
+
     void Start()
     {
         PlayerMovement = FindFirstObjectByType<PlayerMovement>();
@@ -184,15 +190,23 @@ public class TreeCollManager : MonoBehaviour
     // ---------------- Dialogue helpers ----------------
 
     // Seconds after a line appears before a key press is accepted.
-    const float keyDelay = 0.5f;
 
     // Ignores input for keyDelay seconds, then waits for a NEW key press.
     // (Presses during the delay are ignored, which also stops the key that started the talk from counting.)
     IEnumerator WaitForKey()
     {
         yield return new WaitForSeconds(keyDelay);
-        while (!Input.anyKeyDown)
+
+        float elapsedTime = keyDelay;
+
+        while (elapsedTime < textDuration)
+        {
+            if (Input.anyKeyDown)
+                yield break;
+
+            elapsedTime += Time.deltaTime;
             yield return null;
+        }
     }
 
     void BeginTalk()
