@@ -808,17 +808,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 1065418641}
   tilesParent: {fileID: 1383080436}
-  levelDuration: 15
+  levelDuration: 60
   fallHeight: -5
   startInterval: 4
   endInterval: 2.5
   startTilesPerRound: 3
   endTilesPerRound: 5
   warningTime: 0.5
-  respawnTime: 1
+  respawnTime: 2.5
   timerText: {fileID: 2145976379}
   messageText: {fileID: 0}
-  restartDelay: 3
+  restartDelay: 1.5
   beatenLevel: 0
 --- !u!1001 &1898932457
 PrefabInstance:

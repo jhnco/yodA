@@ -195,7 +195,7 @@ public class PressureFloorManager : MonoBehaviour
     {
         levelEnded = true;
         beatenLevel = true;
-        if (timerText != null) timerText.text = "0:00";
+        if (timerText != null) timerText.text = "";
         if (messageText != null) messageText.text = "VICTORY!\nYou survived!";
         Debug.Log("Player won!");
         // TODO: load the next level here, e.g. SceneManager.LoadScene("NextLevel");
