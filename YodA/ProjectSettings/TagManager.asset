@@ -8,6 +8,7 @@ TagManager:
   - CloudDestroyer
   - Cloud
   - quickSand
+  - Ceiling
   layers:
   - Default
   - TransparentFX
@@ -16,7 +17,7 @@ TagManager:
   - Water
   - UI
   - Floor
-  - 
+  - Ceiling
   - 
   - 
   - 

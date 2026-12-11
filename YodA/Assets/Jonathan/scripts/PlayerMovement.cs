@@ -263,27 +263,10 @@ public class PlayerMovement : MonoBehaviour
     void checkColl()
     {
         // Floor only (clouds don't count)
-        RaycastHit2D floorDown = Physics2D.BoxCast(
-            transform.position,
-            groundBoxSize,
-            0f,
-            Vector2.down,
-            checkGroundRayLength,
-            Floor
-        );
-        onFloor = floorDown.collider != null;
+        onFloor = GroundBelow(Floor);
 
         // Floor or cloud
-        RaycastHit2D boxDown = Physics2D.BoxCast(
-            transform.position,
-            groundBoxSize,
-            0f,
-            Vector2.down,
-            checkGroundRayLength,
-            Floor | cloudLayer
-        );
-
-        if (boxDown.collider != null || touchingCloud)
+        if (GroundBelow(Floor | cloudLayer) || touchingCloud)
         {
             grounded = true;
             wasGrounded = true;
@@ -298,6 +281,29 @@ public class PlayerMovement : MonoBehaviour
             lastTimeGrounded = Time.timeSinceLevelLoad;
             wasGrounded = false;
         }
+    }
+
+    bool GroundBelow(LayerMask mask)
+    {
+        float feet = GetFeetPosition().y;
+
+        foreach (RaycastHit2D hit in Physics2D.BoxCastAll(
+            transform.position,
+            groundBoxSize,
+            0f,
+            Vector2.down,
+            checkGroundRayLength,
+            mask))
+        {
+            // Skip one-way platforms you're still passing up through
+            if (hit.collider.TryGetComponent(out OneWayPlatform _) &&
+                feet < hit.collider.bounds.max.y - 0.15f)
+                continue;
+
+            return true;
+        }
+
+        return false;
     }
 
     // ---------------- Cloud detection ----------------
