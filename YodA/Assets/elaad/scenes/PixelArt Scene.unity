@@ -1258,11 +1258,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 531322699926824502, guid: be36ca43a0babc44ba395106737837e5, type: 3}
   m_PrefabInstance: {fileID: 618233049}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &618233057 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4981365432567452700, guid: be36ca43a0babc44ba395106737837e5, type: 3}
-  m_PrefabInstance: {fileID: 618233049}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &676898656
 GameObject:
   m_ObjectHideFlags: 0
@@ -2608,7 +2603,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2554349757026153336, guid: e4f14c31e3d4e474f91e1b7323016dfc, type: 3}
       propertyPath: sceneIndex
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4363475106297173779, guid: e4f14c31e3d4e474f91e1b7323016dfc, type: 3}
       propertyPath: m_LocalScale.x
@@ -3969,13 +3964,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sceneName: 3DScene
-  player: {fileID: 618233057}
-  background: {fileID: 366191334}
-  scriptsToDisable: []
-  pullTrigger: Pulled
-  pullDirection: {x: -1, y: 0}
-  pullDistance: 25
-  duration: 1.8
+  startDelay: 0.5
 --- !u!4 &1952059773
 Transform:
   m_ObjectHideFlags: 0
