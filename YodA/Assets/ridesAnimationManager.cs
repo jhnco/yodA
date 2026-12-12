@@ -16,7 +16,7 @@ public class ridesAnimationManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void ChangeAnimationState(string newAnimation)

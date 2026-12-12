@@ -810,7 +810,7 @@ MonoBehaviour:
   shouldPan: 0
   panSpeed: 3
   padding: 1.1
-  sceneToLoad: 5
+  sceneToLoad: 6
   loadDelay: 0.25
   positionTolerance: 0.05
   sizeTolerance: 0.05

@@ -497,6 +497,7 @@ MonoBehaviour:
   endScale: 0.1
   backOffset: {x: -0.2, y: 0}
   destroyOnFinish: 1
+  collected: 0
 --- !u!1 &308764496
 GameObject:
   m_ObjectHideFlags: 0
@@ -1209,11 +1210,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4981365432567452700, guid: be36ca43a0babc44ba395106737837e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9.9
+      value: -14.44
       objectReference: {fileID: 0}
     - target: {fileID: 4981365432567452700, guid: be36ca43a0babc44ba395106737837e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.09
+      value: -1.047
       objectReference: {fileID: 0}
     - target: {fileID: 4981365432567452700, guid: be36ca43a0babc44ba395106737837e5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1255,6 +1256,11 @@ PrefabInstance:
 --- !u!1 &618233050 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 531322699926824502, guid: be36ca43a0babc44ba395106737837e5, type: 3}
+  m_PrefabInstance: {fileID: 618233049}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &618233057 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4981365432567452700, guid: be36ca43a0babc44ba395106737837e5, type: 3}
   m_PrefabInstance: {fileID: 618233049}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &676898656
@@ -3933,6 +3939,58 @@ Transform:
   - {fileID: 308764498}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1952059771
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1952059773}
+  - component: {fileID: 1952059772}
+  m_Layer: 0
+  m_Name: switch scene
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1952059772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1952059771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 877a18c29c4d8d943a8fc760fda56c7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sceneName: 3DScene
+  player: {fileID: 618233057}
+  background: {fileID: 366191334}
+  scriptsToDisable: []
+  pullTrigger: Pulled
+  pullDirection: {x: -1, y: 0}
+  pullDistance: 25
+  duration: 1.8
+--- !u!4 &1952059773
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1952059771}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 19.023672, y: 11.77613, z: -8.271923}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2007988212
 GameObject:
   m_ObjectHideFlags: 0
@@ -4189,3 +4247,4 @@ SceneRoots:
   - {fileID: 1906313881}
   - {fileID: 1619681294}
   - {fileID: 262031633}
+  - {fileID: 1952059773}
