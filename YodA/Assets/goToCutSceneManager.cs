@@ -31,6 +31,6 @@ public class goToCutSceneManager : MonoBehaviour
 
     private void SwitchScene()
     {
-        SceneManager.LoadScene(6);
+        SceneManager.LoadScene(7);
     }
 }
